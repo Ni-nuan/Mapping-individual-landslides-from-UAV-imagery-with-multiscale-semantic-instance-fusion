@@ -1,0 +1,10 @@
+Metric,Reference,LSDFormer,YOLOv8s-seg,Mask R-CNN,LSY-LF,SlideSIF
+Object count,1058,1147,1074,1648,1425,1161
+Count bias (%),,+8.41,+1.51,+55.77,+34.69,+9.74
+Total area (km²),1.8484,1.8022,2.1065,2.3955,1.7874,1.7605
+Area bias (%),,-2.499,+13.962,+29.597,-3.300,-4.756
+Omission (km²),,0.4370,0.4951,0.3908,0.4310,0.4294
+Commission (km²),,0.3908,0.7532,0.9379,0.3700,0.3415
+Spatial disagreement area (km²),,0.8278,1.2483,1.3287,0.8011,0.7709
+Predictions with ≥2 links (%),,13.08,12.94,8.74,9.40,9.56
+References with ≥2 links (%),,6.33,15.60,21.93,13.14,13.52

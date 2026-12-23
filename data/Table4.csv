@@ -1,0 +1,4 @@
+Design,Domain,Modulation,Bridge,F1,PQ,AP
+No fusion,No,None,0,42.52,27.88,10.574
+Direct fusion,Yes,Unconditional,9632,42.75,28.10,10.702
+Conditional refinement,Yes,Conditional,9632,42.73,28.08,10.686

@@ -1,0 +1,11 @@
+scene,method,instance_precision,instance_recall,SQ,AP75,small_recall,touching_recall
+"Zixing, UAV3",LSDFormer (LS77K),37.40,40.55,65.81,2.73,28.89,16.84
+"Zixing, UAV3",YOLOv8s-seg,39.01,39.60,66.08,1.72,23.62,31.89
+"Zixing, UAV3",Mask R-CNN,27.18,42.34,65.28,2.05,29.65,34.18
+"Zixing, UAV3",LSY-LF,37.54,50.57,66.69,4.93,33.17,37.24
+"Zixing, UAV3",SlideSIF,49.61,54.44,66.83,5.54,35.93,42.60
+Eastern Atsuma,LSDFormer (LS77K),15.96,16.83,63.18,0.28,0.00,14.12
+Eastern Atsuma,YOLOv8s-seg,20.34,25.91,63.17,0.24,6.67,29.41
+Eastern Atsuma,Mask R-CNN,10.75,28.22,61.71,0.05,0.00,32.94
+Eastern Atsuma,LSY-LF,18.36,23.60,62.65,0.22,0.00,30.59
+Eastern Atsuma,SlideSIF,23.81,24.75,63.09,1.24,6.67,25.88

@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+Fig[67].pdf
+Fig[67].png
+*.pth
+output/
